@@ -77,14 +77,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Relação de Jogo | Boavista SC SAF" },
+      { title: "Sistema de Gerenciamento | Boavista SC SAF" },
       {
         name: "description",
         content:
           "Sistema de relação de jogo do Boavista SC SAF para as categorias de base Sub-6 a Sub-10.",
       },
       { name: "author", content: "Boavista SC SAF" },
-      { property: "og:title", content: "Relação de Jogo | Boavista SC SAF" },
+      { property: "og:title", content: "Sistema de Gerenciamento | Boavista SC SAF" },
       {
         property: "og:description",
         content: "Monte, armazene e exporte relações de jogo das categorias de base.",
